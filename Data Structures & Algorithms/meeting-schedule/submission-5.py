@@ -16,3 +16,6 @@ class Solution:
                     return False
             meetings[interval.start] = interval.end
         return True
+
+
+#Notes: First attempt. Conditional is more complex than necessary. Hashmap is not necessary. Can just loop through the rest of the list in the nested for loop.
