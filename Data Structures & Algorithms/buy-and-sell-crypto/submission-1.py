@@ -10,3 +10,4 @@ class Solution:
             
         return max_profit
 
+#Note: Time complexity is O(n^2) because of nested for loops, which is not ideal. This is the "brute force" approach to the problem.
