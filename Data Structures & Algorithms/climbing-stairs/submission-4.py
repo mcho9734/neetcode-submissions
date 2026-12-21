@@ -10,3 +10,4 @@ class Solution:
                 memo[x] = dfs(x-1) + dfs(x-2)
             return memo[x]
         return dfs(n)
+#Top-down approach.
