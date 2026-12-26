@@ -14,3 +14,5 @@ class Solution:
             if root.left:
                 root.left = self.invertTree(root.left)
         return root
+
+#Note: Don't need to check if root.right / root.left. If they don't exist, then they will return None & not attempt to invert children.
