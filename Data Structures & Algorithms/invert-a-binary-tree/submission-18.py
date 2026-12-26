@@ -18,3 +18,5 @@ class Solution:
             if node.right:
                 stack.append(node.right)
         return root
+
+#Note: DFS with explicit stack. Works better than recursive stack for deep trees where call stack gets too large.
