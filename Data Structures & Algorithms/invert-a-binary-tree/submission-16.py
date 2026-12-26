@@ -12,3 +12,5 @@ class Solution:
             self.invertTree(root.right)
             self.invertTree(root.left)
         return root
+
+#Note: DFS solution, utilizes call stack w/ recursion.
