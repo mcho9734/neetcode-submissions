@@ -18,3 +18,5 @@ class Solution:
                 root.right = self.invertTree(root.left)
                 root.left = None
         return root
+
+#Note: Don't need that many if-else statements to check if root.right and root.left exist. If they don't exist, then they will return None & not attempt to invert children.
