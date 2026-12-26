@@ -19,4 +19,5 @@ class Solution:
                 root.left = None
         return root
 
-#Note: Don't need that many if-else statements to check if root.right and root.left exist. If they don't exist, then they will return None & not attempt to invert children.
+#Can use multiple assignment to swap root.right and root.left without creating a temp variable -> can eliminate the elif/else statements. It doesn't matter if
+#root.right or root.left is None (no error).
