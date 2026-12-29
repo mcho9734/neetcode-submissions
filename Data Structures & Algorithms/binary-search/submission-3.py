@@ -11,3 +11,5 @@ class Solution:
                 r = m - 1
             m = (l + r) // 2
         return -1
+
+#Note: Better to initialize m at the beginning of the loop. Then, dont need to initialize it before the while loop. Also, m = l + (r - l) // 2 is more optimal, as it avoids overflow error.
