@@ -11,3 +11,5 @@ class Solution:
             else:
                 return binary_search(nums, l, r-1, target)
         return binary_search(nums, 0, len(nums)-1, target)
+
+#Note: Recursive solution requires more space than iterative solution. Helper function is used so that indexes can be tracked.
