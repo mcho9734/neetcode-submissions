@@ -7,3 +7,5 @@ class Solution:
             else:
                 seen.add(num)
         return list(seen)[0]
+
+#Note: Requires more space than the bitwise XOR solution.
