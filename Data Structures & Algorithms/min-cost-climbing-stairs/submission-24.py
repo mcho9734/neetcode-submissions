@@ -7,3 +7,5 @@ class Solution:
                 memo.append(min(cost[n - 1] + climbStairs(cost[:n - 1]), cost[n - 2] + climbStairs(cost[:n - 2])))
             return memo[n]
         return climbStairs(cost)
+
+#Note: Top-Down Solution
